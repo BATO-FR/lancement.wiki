@@ -17,6 +17,10 @@ Pour la version 0 de la Bato, 3 tables ont été produites avec le même modèle
 - la partie OpenStreetMap
 - la fusion des deux
 
+La partie open data utilisée pour la Bato fin 2015 comprend:
+- 22 fichiers CSV ou SIG
+- 44 fichiers structurés GTFS ou Neptune
+
 La partie OpenStreetMap a été produite en exécutant un seul des scripts développés par Frédéric Rodrigo en 2014, qui permettent d'extraire toutes les données (TC mais aussi stationnement, covoiturage etc.), le script STOPS.SQL ; 
 ce script n'extrait que les stops qui font partie d'une relation public_transport /
 Il faudra, pour la BATO, compléter par les arrêts de TC qui ne sont pas dans une relation public_transport, mais simplement des nodes highway=bus_stop , ou railway=halt, station ou tram_stop .
