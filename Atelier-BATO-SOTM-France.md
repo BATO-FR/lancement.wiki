@@ -1,9 +1,13 @@
-petit compte-rendu de l'atelier
+# Lancement le 21 mai 2016 lors de [State of the Map - France](http://openstreetmap.fr/sotmfr2016)
+# petit compte-rendu de l'atelier
 
-participants
+## participants
 Noémie Lehuby, Pascal Rhod, Patrick Gendre, Yves Bonin, Marin, Florian Lainez, Ben Fournier, Denis Heifer, Thomas Gratier, Quentin, Frédéric Rodrigo, Silvio Rousic, Robin Vettier, JP Olivero?, Bertrand Billoud
 
+## historique
 Suite à la présentation du Cerema d'hier http://mim.cete-aix.fr/spip.php?article418, l'objectif est de voir comment avancer pour créer un projet BATO.
+
+## principes
 L'idée de reprendre le principe de BANO fait consensus : une base regroupant toutes les sources de données open data et OSM, des scripts de test/correction/fusion, une base fusionnée en conservant systématiquement la donnée OSM, où chaque arrêt avec ses propres identifiant BATO, mais en conservant les identifiants de chaque producteur de donnée.
 
 Egalement, l'idée de se limiter aux arrêts physiques, sur le terrain, fait consensus.
@@ -15,6 +19,7 @@ Le projet met à dispo les données elles-mêmes, mais aussi les résultats des 
 Aux producteurs de données open data ensuite d'aller voir les résultats et d'en tirer parti pour améliorer leur qualité.
 Concernant les données OSM, comme pour la BANO, l'idée n'est PAS d'importer en masse les données open data, mais d'apporter à la communauté des infos utiles pour compléter progressivement les arrêts dans OSM, avec une validation sur le terrain.
 
+## prochaines étapes
 Les prochaines étapes sont:
 - créer un dépôt github et une organisation BATO est pris, on prend BATO-FR
 - le CEREMA fournit (sur le dépôt ou à une autre adresse) son état actuel d'avancement ; le Cerema essaiera de contribuer sur la documentation notamment et dans les discussions, mais ne pourra sans doute guère contribuer techniquement à la mise au point des scripts ;
