@@ -12,4 +12,14 @@ Ces indicateurs n'ont par ailleurs pas vocation, a priori, à figurer dans la BA
 La base ATC incluait également des données sur les regroupements d'arrêts en arrêts commerciaux et les lignes, qui ne sont pas dans le périmètre de la BATO: seule la table baseatc_quays est réutilisée dans la BATO.
 Au total, la table Quays comprend 33 colonnes dont 8 pour les indicateurs ; les 25 autres sont issues du [modèle d'arrêt partagé de l'AFIMB](http://www.developpement-durable.gouv.fr/Reutilisation-des-donnees.html)
 
+Pour la version 0 de la Bato, 3 tables ont été produites avec le même modèle de table Quays : 
+- la partie open data
+- la partie OpenStreetMap
+- la fusion des deux
+
+La partie OpenStreetMap a été produite en exécutant un seul des scripts développés par Frédéric Rodrigo en 2014, qui permettent d'extraire toutes les données (TC mais aussi stationnement, covoiturage etc.), le script STOPS.SQL ; 
+ce script n'extrait que les stops qui font partie d'une relation public_transport /
+Il faudra, pour la BATO, compléter par les arrêts de TC qui ne sont pas dans une relation public_transport, mais simplement des nodes highway=bus_stop , ou railway=halt, station ou tram_stop .
+Il faudrait également compléter par les ports et les aéroports.
+En outre, cette V0 ATC_BATO ne contient que les données pour la Métropole et doit être complétée pour l'Outre-Mer.
 
