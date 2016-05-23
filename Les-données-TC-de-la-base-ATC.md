@@ -5,3 +5,8 @@ Pour les données provenant d'open data TC structuré, les données actuelles GT
 - réutilisation de scripts SQL écrits dans la BD de l'application Chouette, en 2013 lors d'un stage, pour calculer des indicateurs associés aux arrêts de transport, qui font partie des données publiées dans la base ATC : nombre d'habitants autour des arrêts, nombre de passages aux arrêts, amplitude horaire...
 
 L'architecture actuelle n'est pas satisfaisante: il serait plus clair et plus maintenables de calculer ces indicateurs en dehors de la base ATC, en utilisant [la librairie gtfslib-python](https://github.com/afimb/gtfslib-python), conçue précisément pour cela. Cela pourrait impliquer de convertir (mais les dernières données open data qui restaient publiées uniquement en NEPTUNE étaient celles des Bouches-du-Rhône, qui sont [désormais également publiées en GTFS](http://www.lepilote.com/fr/open-data/83)).
+
+Ces indicateurs n'ont par ailleurs pas vocation, a priori, à figurer dans la BATO.
+
+La base ATC incluait également des données sur les regroupements d'arrêts en arrêts commerciaux et les lignes, qui ne sont pas dans le périmètre de la BATO: seule la table baseatc_quay est réutilisée dans la BATO.
+
