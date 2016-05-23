@@ -22,8 +22,8 @@ Pour la version 0 de la Bato, 3 tables ont été produites avec le même modèle
 
 ## source open data
 La partie open data utilisée pour la Bato fin 2015 comprend:
-- 22 fichiers CSV ou SIG
-- 44 fichiers structurés GTFS ou Neptune
+- [22 fichiers CSV ou SIG](https://github.com/BATO-FR/lancement/blob/master/atc-bato-SIG2015.csv)
+- [44 fichiers structurés GTFS ou Neptune](https://github.com/BATO-FR/lancement/blob/master/atc-bato-opendata2015.csv)
 
 ## source OSM
 La partie OpenStreetMap a été produite en exécutant un seul des scripts développés par Frédéric Rodrigo en 2014, qui permettent d'extraire toutes les données (TC mais aussi stationnement, covoiturage etc.), le script STOPS.SQL ; 
