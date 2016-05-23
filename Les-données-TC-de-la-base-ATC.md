@@ -27,10 +27,11 @@ La partie open data utilisée pour la Bato fin 2015 comprend:
 
 ## source OSM
 La partie OpenStreetMap a été produite en exécutant un seul des [scripts développés par Frédéric Rodrigo en 2014](http://www.cete-mediterranee.fr/tt13/www/spip.php?article358), qui permettent d'extraire toutes les données (TC mais aussi stationnement, covoiturage etc.), le [script STOP.SQL](https://github.com/BATO-FR/lancement/blob/master/stop.sql) - directement sur une base importée depuis un fichier .pbf pour la France, sans utiliser overpass - ; 
-ce script n'extrait que les stops qui font partie d'une relation public_transport /
+ce script n'extrait que les stops qui font partie d'une relation `public_transport=stop_position` ou `platform`.
+Il faudra, pour la BATO, compléter par les arrêts de TC qui ne sont pas dans une relation public_transport, mais simplement des nodes `highway=bus_stop` , ou `railway=halt`, `station` ou `tram_stop` . Nous l'avons testé avec osmosis à partir du fichier .pbf pour la France (cela ajoute plusieurs milliers d'arrêts environ à ceux trouvés par la requête STOP) mais pas intégré dans nos données.
 
 ## reste à faire...
-Il faudra, pour la BATO, compléter par les arrêts de TC qui ne sont pas dans une relation public_transport, mais simplement des nodes highway=bus_stop , ou railway=halt, station ou tram_stop .
+
 Il faudrait également compléter par les ports et les aéroports.
 En outre, cette V0 ATC_BATO ne contient que les données pour la Métropole et doit être complétée pour l'Outre-Mer.
 
