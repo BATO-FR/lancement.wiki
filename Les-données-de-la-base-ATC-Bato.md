@@ -26,12 +26,8 @@ La partie open data utilisée pour la Bato fin 2015 comprend:
 - [44 fichiers structurés GTFS ou Neptune](https://github.com/BATO-FR/lancement/blob/master/atc-bato-opendata2015.csv)
 
 ## source OSM
-A noter qu'un [diagnostic sur le modèle de données d'arrêts de transport public présentes dans la base OpenStreetMap](http://mim.cete-aix.fr/spip.php?article416) a été fait par Christophe Duquesne, Aurige, notamment en vue de comparer avec les normes européennes existantes. 
 La partie OpenStreetMap a été produite en exécutant un seul des [scripts développés par Frédéric Rodrigo en 2014](http://www.cete-mediterranee.fr/tt13/www/spip.php?article358), qui permettent d'extraire toutes les données (TC mais aussi stationnement, covoiturage etc.), le [script STOP.SQL](https://github.com/BATO-FR/lancement/blob/master/stop.sql) - directement sur une base importée depuis un fichier .pbf pour la France, sans utiliser overpass - ; 
 ce script n'extrait que les stops qui font partie d'une relation public_transport /
-
-
-
 
 ## reste à faire...
 Il faudra, pour la BATO, compléter par les arrêts de TC qui ne sont pas dans une relation public_transport, mais simplement des nodes highway=bus_stop , ou railway=halt, station ou tram_stop .
