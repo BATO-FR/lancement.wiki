@@ -22,7 +22,7 @@ Pour la version 0 de la Bato, 3 tables ont été produites avec le même modèle
 
 ## données bato-atc V0
 Les données de la base sont [téléchargeables dans ce répertoire sous forme de fichiers Shapefiles](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/): 
-- [base_atc_opendata](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/base_ATC_opendata.zip) contient les arrêts open data (gtfs, neptune, csv, shp, xls...): cf. ci-dessous
+- [base_atc_opendata](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/base_ATC_opendata.zip) contient les arrêts open data (gtfs, neptune, csv, shp, xls...) sur la base du [recensement des sources open data maintenu par le Cerema](http://petitpois.passim.info/poi/search?ack=&k=&q=open+data&w=&s=active) : cf. ci-dessous pour la liste des sources
 - [base_osm_complement](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/base_OSM_complement.zip) contient les arrêts OSM: cf. ci-dessous
 
 La règle de fusion adoptée pour cette base est : 
