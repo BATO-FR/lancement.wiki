@@ -20,6 +20,16 @@ Pour la version 0 de la Bato, 3 tables ont été produites avec le même modèle
 - la partie OpenStreetMap
 - la fusion des deux
 
+## données bato-atc V0
+Les données de la base sont [téléchargeables dans ce répertoire sous forme de fichiers Shapefiles](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/): 
+- [base_atc_opendata](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/base_ATC_opendata.zip) contient les arrêts open data (gtfs, neptune, csv, shp, xls...): cf. ci-dessous
+- [base_osm_complement](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/base_OSM_complement.zip) contient les arrêts OSM: cf. ci-dessous
+La règle de fusion adoptée pour cette base est : 
+- garder en priorité les arrêts de référentiels régionaux par rapport aux autres open data (en pratique seul le Stif est dans ce cas: nous n'avons pas gardé les données Transilien ni RATP dans notre base)
+- garder en priorité les arrêts open data par rapport à OSM : on supprime les arrêts OSM qui n'ont pas de nom, ou qui ont le même nom qu'un arrêt existant et sont à moins de 100 mètres de cet arrêt
+Cette règle très simple donne [une 1ère idée du contenu d'une base nationale d'arrêts de TC](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/tests-BATO.pdf); évidemment il reste encore beaucoup de travail pour dédoublonner correctement les points (c'est d'ailleurs un des gros intérêts d'un travail collaboratif que d'améliorer collectivement la qualité des données).
+Puisque les règles de fusion des sources données seront différentes dans la BATO, nous n'avons pas inclus ici les données fusionnées, néanmoins bien sûr toutes les données sont disponibles sur demande auprès de Patrick Gendre ou Silvio Rousic.
+
 ## source open data
 La partie open data utilisée pour la Bato fin 2015 comprend:
 - [22 fichiers CSV ou SIG](https://github.com/BATO-FR/lancement/blob/master/atc-bato-SIG2015.csv)
