@@ -34,8 +34,8 @@ Puisque les règles de fusion des sources données seront différentes dans la B
 
 ## source open data
 La partie open data utilisée pour la Bato fin 2015 comprend:
-- [22 fichiers CSV ou SIG](https://github.com/BATO-FR/lancement/blob/master/atc-bato-SIG2015.csv)
-- [44 fichiers structurés GTFS ou Neptune](https://github.com/BATO-FR/lancement/blob/master/atc-bato-opendata2015.csv)
+- [22 fichiers CSV ou SIG](https://github.com/BATO-FR/lancement/blob/master/atc_bato_SIG_2015.csv)
+- [44 fichiers structurés GTFS ou Neptune](https://github.com/BATO-FR/lancement/blob/master/atc_bato_horaires_2015.csv)
 
 ## source OSM
 La partie OpenStreetMap a été produite en exécutant un seul des [scripts développés par Frédéric Rodrigo en 2014](http://www.cete-mediterranee.fr/tt13/www/spip.php?article358), qui permettent d'extraire toutes les données (TC mais aussi stationnement, covoiturage etc.), le [script STOP.SQL](https://github.com/BATO-FR/lancement/blob/master/stop.sql) - directement sur une base importée depuis un fichier .pbf pour la France, sans utiliser overpass - ; 
