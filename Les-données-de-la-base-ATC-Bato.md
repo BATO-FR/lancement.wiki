@@ -24,6 +24,7 @@ Pour la version 0 de la Bato, 3 tables ont été produites avec le même modèle
 Les données de la base sont [téléchargeables dans ce répertoire sous forme de fichiers Shapefiles](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/): 
 - [base_atc_opendata](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/base_ATC_opendata.zip) contient les arrêts open data (gtfs, neptune, csv, shp, xls...): cf. ci-dessous
 - [base_osm_complement](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/base_OSM_complement.zip) contient les arrêts OSM: cf. ci-dessous
+
 La règle de fusion adoptée pour cette base est : 
 - garder en priorité les arrêts de référentiels régionaux par rapport aux autres open data (en pratique seul le Stif est dans ce cas: nous n'avons pas gardé les données Transilien ni RATP dans notre base)
 - garder en priorité les arrêts open data par rapport à OSM : on supprime les arrêts OSM qui n'ont pas de nom, ou qui ont le même nom qu'un arrêt existant et sont à moins de 100 mètres de cet arrêt
