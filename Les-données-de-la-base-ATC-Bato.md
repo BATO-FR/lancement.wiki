@@ -3,11 +3,11 @@ Le [principe de fonctionnement de la base ATC a été décrit en détail en 2014
 
 Pour les données provenant d'open data TC structuré, les données actuelles GTFS et NEPTUNE ont été importées via [l'application CHOUETTE](http://www.chouette.mobi), pour plusieurs raisons:
 - possibilité d'importer des données aux 2 formats GTFS et Neptune
-- réutilisation de scripts SQL écrits dans la BD de l'application Chouette, en 2013 lors d'un stage, pour calculer des indicateurs associés aux arrêts de transport, qui font partie des données publiées dans la base ATC : nombre d'habitants autour des arrêts, nombre de passages aux arrêts, amplitude horaire...
+- réutilisation de [scripts SQL écrits dans la BD de l'application Chouette](http://mim.cete-aix.fr/spip.php?article363), en 2013 lors d'un stage, pour calculer des indicateurs associés aux arrêts de transport, qui font partie des données publiées dans la base ATC : nombre d'habitants autour des arrêts, nombre de passages aux arrêts, amplitude horaire...
 
 ## calculs d'indicateurs
-Dans Chouette, les données de chaque réseau de TC sont dans un schéma séparé, sur lequel on applique les scripts SQL pour calcul les indicateurs.
-L'architecture actuelle n'est pas satisfaisante: il serait plus clair et plus maintenables de calculer ces indicateurs en dehors de la base ATC, en utilisant [la librairie gtfslib-python](https://github.com/afimb/gtfslib-python), conçue précisément pour cela. Cela pourrait impliquer de convertir en amont des données en GTFS (mais les dernières données open data qui restaient publiées uniquement en NEPTUNE étaient celles des Bouches-du-Rhône, qui sont [désormais également publiées en GTFS](http://www.lepilote.com/fr/open-data/83)).
+Dans Chouette, les données de chaque réseau de TC sont dans un schéma séparé, sur lequel on applique les scripts SQL pour calculer les indicateurs.
+L'architecture actuelle n'est pas satisfaisante: il serait plus clair et plus maintenable de calculer ces indicateurs en dehors de la base ATC, en utilisant [la librairie gtfslib-python](https://github.com/afimb/gtfslib-python), conçue précisément pour cela. Cela pourrait impliquer de convertir en amont des données en GTFS (mais les dernières données de TC open data qui restaient publiées uniquement en NEPTUNE étaient celles des Bouches-du-Rhône, qui sont [désormais également publiées en GTFS](http://www.lepilote.com/fr/open-data/83)).
 Pour mémoire, [8 indicateurs sont calculés actuellement](https://github.com/BATO-FR/lancement/blob/master/indicateurs_ATC_quays).
 Ces indicateurs n'ont par ailleurs pas vocation, a priori, à figurer dans la BATO.
 
@@ -28,6 +28,7 @@ Les données de la base sont [téléchargeables dans ce répertoire sous forme d
 La règle de fusion adoptée pour cette base est : 
 - garder en priorité les arrêts de référentiels régionaux par rapport aux autres open data (en pratique seul le Stif est dans ce cas: nous n'avons pas gardé les données Transilien ni RATP dans notre base)
 - garder en priorité les arrêts open data par rapport à OSM : on supprime les arrêts OSM qui n'ont pas de nom, ou qui ont le même nom qu'un arrêt existant et sont à moins de 100 mètres de cet arrêt
+
 Cette règle très simple donne [une 1ère idée du contenu d'une base nationale d'arrêts de TC](http://www.cete-mediterranee.fr/tt13/www/imgarea/bato/tests-BATO.pdf); évidemment il reste encore beaucoup de travail pour dédoublonner correctement les points (c'est d'ailleurs un des gros intérêts d'un travail collaboratif que d'améliorer collectivement la qualité des données).
 Puisque les règles de fusion des sources données seront différentes dans la BATO, nous n'avons pas inclus ici les données fusionnées, néanmoins bien sûr toutes les données sont disponibles sur demande auprès de Patrick Gendre ou Silvio Rousic.
 
